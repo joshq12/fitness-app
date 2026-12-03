@@ -32,7 +32,16 @@ interface models {
         var equipment: String,
         var difficultyLevel: Difficulty,
         var caloriesPerMin: Double
-    ) : Entity
+    ) : Entity {
+        constructor(
+            id: Int,
+            name: String,
+            muscleGroup: String,
+            equipment: String,
+            difficultyLevel: String,
+            caloriesPerMin: Double
+        ) : this(id, name, muscleGroup, equipment, difficultyLevel, caloriesPerMin)
+    }
 }
 interface Entity { val id: Int }
 

@@ -6,7 +6,7 @@ class ExerciseAPI : Store<models.WeightExercise>() {
 
     fun add(
         name: String, muscleGroup: String, equipment: String,
-        difficultyLevel: models.Difficulty, caloriesPerMin: Double
+        difficultyLevel: String, caloriesPerMin: Double
     ): models.WeightExercise {
         validationError(name, muscleGroup, equipment, caloriesPerMin, null)
             ?.let { throw IllegalArgumentException(it) }
