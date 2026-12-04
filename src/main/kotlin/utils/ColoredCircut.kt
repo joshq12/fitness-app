@@ -1,10 +1,9 @@
-package resilience
+package utils
 
 
 import kotlin.coroutines.AbstractCoroutineContextElement
 import kotlin.coroutines.CoroutineContext
 import kotlin.coroutines.cancellation.CancellationException
-import kotlin.coroutines.currentCoroutineContext
 import kotlin.coroutines.sync.Mutex
 import kotlin.coroutines.sync.withLock
 import kotlin.time.Duration
@@ -63,6 +62,10 @@ class ColoredCircuitBreaker(
             onFailure(traceId, e)
             throw e
         }
+    }
+
+    private fun currentCoroutineContext() {
+        TODO("Not yet implemented")
     }
 
     private suspend fun beforeCall(traceId: String) = mutex.withLock {

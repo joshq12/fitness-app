@@ -1,15 +1,18 @@
+/*
 package controllers
 
 import models.User
 import utils.Validators
 
-abstract class UserAPI : Store<User>() {
+class UserAPI : Store<User>() {
 
-    protected abstract val nextId: Int?
+    protected val nextId: Int?
 
     interface Entity { val id: Int }
 
-    /** Table: User (id, name, email, gender, height, current weight) */
+    */
+/** Table: User (id, name, email, gender, height, current weight) *//*
+
     data class User(
         override val id: Int,
         var name: String,
@@ -63,4 +66,4 @@ abstract class UserAPI : Store<User>() {
             "That email is already in use."
         else -> null
     }
-}
+}*/

@@ -5,12 +5,12 @@ import kotlin.test.*
 
 class WorkoutLogAPITest {
     private lateinit var users: UserAPI
-    private lateinit var exercises: ExerciseAPI
-    private lateinit var api: WorkoutLog
+    private lateinit var exercises: WeightExerciseAPI
+    private lateinit var api: WorkoutAPI
 
 
     @BeforeTest fun setup() {
-        users = UserAPI(); exercises = ExerciseAPI(); api = WorkoutLog(users, exercises)
+        users = UserAPI(); exercises = WeightExerciseAPI(); api = WorkoutAPI(users, exercises)
         users.add("A", "a@x.com", "Female", 170.0, 60.0)   // id 1
         users.add("B", "b@x.com", "Male", 180.0, 80.0)     // id 2
         exercises.add("Bench Press", "Chest", "Barbell", "INTERMEDIATE" , 6.0)  // id 1

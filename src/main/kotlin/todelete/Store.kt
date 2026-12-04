@@ -1,6 +1,6 @@
 package controllers
 
-import models.Entity
+import todelete.Entity
 
 /** Shared in-memory storage logic so every API shares it instead of duplicating it (DRY). */
 abstract class Store<T : Entity> {

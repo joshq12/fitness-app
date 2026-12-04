@@ -1,13 +1,22 @@
+/*
 package models
 
-interface Entity { val id: Int }
+import maybe.Entity
+import maybe.models
+
 import views.MenuView
 
 fun main(MenuView: MenuView.(models.User, Exercise, WorkoutLog) -> Unit) {
     val users = User()
     val exercises = Exercise()
     val logs = WorkoutLog(users, exercises)
-    loadSampleData(users, exercises, logs,)
+    loadSampleData(
+        users,
+        exercises,
+        logs,
+        log = TODO(),
+        add = TODO(),
+    )
     MenuView(users, exercises, logs).run()
 }
 
@@ -42,10 +51,13 @@ annotation class WorkoutLog
 
 annotation class Exercise
 
-/** A goal/routine the user wants to build, e.g. "Run regularly" (target = sessions per week). */
+*/
+/** A goal/routine the user wants to build, e.g. "Run regularly" (target = sessions per week). *//*
+
 data class Habit(
     override val id: Int,
     var name: String,
     var category: String,
     var targetPerWeek: Int
 ) : Entity
+*/

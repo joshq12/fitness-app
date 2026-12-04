@@ -1,19 +1,18 @@
 package controllers
 
-import models.Difficulty
 import java.awt.AWTEventMulticaster.add
 import kotlin.test.*
 
 class ExerciseAPITest(
-    val findById: ExerciseAPI.(Int) -> Unit,
-    val update: ExerciseAPI.(Int, String, String, String, String, Double) -> Boolean,
-    val delete: ExerciseAPI.(Int) -> Boolean,
-    val all: ExerciseAPI.() -> Unit
+    val findById: WeightExerciseAPI.(Int) -> Unit,
+    val update: WeightExerciseAPI.(Int, String, String, String, String, Double) -> Boolean,
+    val delete: WeightExerciseAPI.(Int) -> Boolean,
+    val all: WeightExerciseAPI.() -> Unit
 ) {
-    private lateinit var api: ExerciseAPI
+    private lateinit var api: WeightExerciseAPI
 
     @BeforeTest fun setup() {
-        api = ExerciseAPI()
+        api = WeightExerciseAPI()
         api.run {
             add("Bench Press", "Chest", "Barbell", "INTERMEDIATE" , 6.0)
             add("Push Up", "Chest", "None", "BEGINNER" , 5.0)
